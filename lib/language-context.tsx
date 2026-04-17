@@ -17,7 +17,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     const saved = localStorage.getItem('locale') as Locale;
-    if (saved && (saved === 'fa' || saved === 'en')) {
+    if (saved && (saved === 'fa' || saved === 'en' || saved === 'hy')) {
       setLocaleState(saved);
     }
   }, []);

@@ -1,71 +1,151 @@
 "use client"
 
 import { 
-  FileText, 
   Stamp, 
-  Building2, 
-  Plane, 
-  Heart,
-  CheckCircle2
+  FileCheck,
+  Briefcase,
+  CreditCard,
+  Scale,
+  Landmark,
+  Languages,
+  CheckCircle2,
+  ArrowRight,
+  ArrowLeft
 } from "lucide-react"
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card"
 import { useLanguage } from "@/lib/language-context"
 
-const icons = [FileText, Stamp, Building2, Plane, Heart]
-
 const servicesData = {
   fa: [
     {
-      title: "ترجمه رسمی مدارک",
-      description: "ترجمه رسمی کلیه مدارک تحصیلی، شخصی و تجاری",
-      features: ["فارسی", "آلمانی", "انگلیسی", "فرانسوی", "ایتالیایی", "ارمنی"],
+      title: "مهر نوتار",
+      description: "تایید مدارک با مهر نوتار رسمی",
+      features: ["تایید رسمی مدارک", "مهر نوتار معتبر", "پذیرش در تمام ادارات"],
+      icon: Stamp,
     },
     {
-      title: "مهر آپوستیل",
-      description: "انجام امور مهر آپوستیل وزارتخانه‌ها",
-      features: ["وزارت دادگستری", "امور خارجه", "سفارتها"],
+      title: "مهر اپوستیل",
+      description: "مهر اپوستیل وزارت خارجه و وزارت دادگستری",
+      features: ["وزارت خارجه", "وزارت دادگستری", "سفارت‌ها"],
+      icon: FileCheck,
     },
     {
-      title: "ثبت شرکت",
-      description: "ثبت شرکت و انجام تمام امور وابسته",
-      features: ["سوشال کد", "افتتاح حساب", "تعیین حسابدار", "کارت اقامت"],
+      title: "خدمات ورک پرمیت",
+      description: "انجام امور اجازه کار در ارمنستان",
+      features: ["مجوز کار رسمی", "پیگیری پرونده", "مشاوره تخصصی"],
+      icon: Briefcase,
     },
     {
-      title: "مشاوره مهاجرت",
-      description: "مشاوره تخصصی مهاجرت و راهنمایی تشکیل پرونده ویزا",
-      features: ["مهاجرت به آلمان", "مهاجرت به ایتالیا"],
+      title: "خدمات کارت اقامت",
+      description: "دریافت و تمدید کارت اقامت",
+      features: ["دریافت اقامت", "تمدید کارت", "تغییر وضعیت"],
+      icon: CreditCard,
     },
     {
-      title: "ثبت ازدواج بین‌المللی",
-      description: "ثبت رسمی ازدواج بین‌المللی در ارمنستان",
-      features: ["مشاوره حقوقی", "ثبت رسمی", "ترجمه مدارک"],
+      title: "مشاوره حقوقی و قانونی",
+      description: "مشاوره تخصصی در امور حقوقی",
+      features: ["مشاوره رایگان اولیه", "راهنمایی قانونی", "پیگیری پرونده‌ها"],
+      icon: Scale,
+    },
+    {
+      title: "افتتاح حساب فینتیبا",
+      description: "کمک در افتتاح حساب Fintiba برای ویزای آلمان",
+      features: ["راهنمایی کامل", "پشتیبانی فارسی", "تایید سریع"],
+      icon: Landmark,
+    },
+    {
+      title: "ترجمه مدارک آلمانی",
+      description: "ترجمه رسمی + لگال مدارک + مهر اپوستیل",
+      features: ["ترجمه رسمی", "لگال‌سازی", "مهر اپوستیل"],
+      icon: Languages,
     },
   ],
   en: [
     {
-      title: "Official Translation",
-      description: "Official translation of all educational, personal and commercial documents",
-      features: ["Persian", "German", "English", "French", "Italian", "Armenian"],
+      title: "Notary Stamp",
+      description: "Document certification with official notary stamp",
+      features: ["Official certification", "Valid notary stamp", "Accepted everywhere"],
+      icon: Stamp,
     },
     {
-      title: "Apostille Services",
-      description: "Apostille certification from ministries",
-      features: ["Ministry of Justice", "Foreign Affairs", "Embassies"],
+      title: "Apostille Stamp",
+      description: "Ministry of Foreign Affairs & Justice apostille",
+      features: ["Foreign Ministry", "Ministry of Justice", "Embassies"],
+      icon: FileCheck,
     },
     {
-      title: "Company Registration",
-      description: "Company registration and all related services",
-      features: ["Social Code", "Bank Account", "Accountant", "Residence Permit"],
+      title: "Work Permit Services",
+      description: "Work permit processing in Armenia",
+      features: ["Official work permit", "Case follow-up", "Expert consultation"],
+      icon: Briefcase,
     },
     {
-      title: "Immigration Consultation",
-      description: "Specialized immigration consultation and visa file guidance",
-      features: ["Immigration to Germany", "Immigration to Italy"],
+      title: "Residence Card Services",
+      description: "Residence card acquisition and renewal",
+      features: ["Card acquisition", "Card renewal", "Status change"],
+      icon: CreditCard,
     },
     {
-      title: "International Marriage",
-      description: "Official international marriage registration in Armenia",
-      features: ["Legal Consultation", "Official Registration", "Document Translation"],
+      title: "Legal Consultation",
+      description: "Expert legal and juridical consulting",
+      features: ["Free initial consultation", "Legal guidance", "Case follow-up"],
+      icon: Scale,
+    },
+    {
+      title: "Fintiba Account Opening",
+      description: "Assistance with Fintiba account for German visa",
+      features: ["Complete guidance", "Persian support", "Fast approval"],
+      icon: Landmark,
+    },
+    {
+      title: "German Document Translation",
+      description: "Official translation + Legalization + Apostille stamp",
+      features: ["Official translation", "Legalization", "Apostille stamp"],
+      icon: Languages,
+    },
+  ],
+  hy: [
+    {
+      title: "Notar Knik",
+      description: "Pastatghteri hastatum pashtoneakan notarov",
+      features: ["Pashtoneakan hastatum", "Vaver notar knik", "Yndunvum amenur"],
+      icon: Stamp,
+    },
+    {
+      title: "Apostil Knik",
+      description: "Artakin gortseri ev artadatutyan nakhararutyunneri apostil",
+      features: ["Artakin gortseri nakh.", "Artadatutyan nakh.", "Despanatner"],
+      icon: FileCheck,
+    },
+    {
+      title: "Ashkhatanki Tuyltvutyun",
+      description: "Ashkhatanki tuyltvutyan dzevakerpum Hayastanum",
+      features: ["Pashtoneakan tuyltvutyun", "Gortsi hetkntum", "Masnagitakan khorhrdatvutyun"],
+      icon: Briefcase,
+    },
+    {
+      title: "Katsutyаn Qarti Tsarayutyunner",
+      description: "Katsutyаn qarti dzerqberum ev erkararayum",
+      features: ["Qarti dzerqberum", "Qarti erkararayum", "Kargavijakі pokhutyan"],
+      icon: CreditCard,
+    },
+    {
+      title: "Iravakan Khorhrdatvutyun",
+      description: "Masnagitakan iravakan khorhrdatvutyun",
+      features: ["Anvjar skzbnakan khorhrdatvutyun", "Iravakan ughghekutyun", "Gortseri hetkntum"],
+      icon: Scale,
+    },
+    {
+      title: "Fintiba Hashvi Batsun",
+      description: "Fintiba hashvi batsman ozhаndakutyun germanakan vizayi hamar",
+      features: ["Amboghjakan ughghekutyun", "Parseren ajaktsutyan", "Arag hastatum"],
+      icon: Landmark,
+    },
+    {
+      title: "Germaneren Pastatghteri Targmanutyun",
+      description: "Pashtoneakan targmanutyun + Legalizatsia + Apostil knik",
+      features: ["Pashtoneakan targmanutyun", "Legalizatsia", "Apostil knik"],
+      icon: Languages,
     },
   ],
 }
@@ -73,38 +153,51 @@ const servicesData = {
 export function Services() {
   const { locale, t } = useLanguage()
   const services = servicesData[locale]
+  const Arrow = locale === 'fa' ? ArrowLeft : ArrowRight
+
+  const getMainTitle = () => {
+    if (locale === 'fa') return 'خدمات حقوقی و ترجمه در ارمنستان'
+    if (locale === 'hy') return 'Iravakan ev Targmanchakan Tsarayutyunner Hayastanum'
+    return 'Legal and Translation Services in Armenia'
+  }
+
+  const getRequestText = () => {
+    if (locale === 'fa') return 'درخواست خدمات'
+    if (locale === 'hy') return 'Patvirel Tsarayutyunny'
+    return 'Request Service'
+  }
 
   return (
-    <section id="services" className="py-20 lg:py-28 bg-secondary/50">
+    <section id="services" className="py-20 lg:py-28 bg-muted">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center mb-16">
-          <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4">
+          <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4 border border-primary/20">
             {t.services.title}
           </span>
-          <h2 className="text-3xl lg:text-4xl font-bold text-foreground mb-4 text-balance">
-            {locale === 'fa' ? 'خدمات حقوقی و ترجمه در ارمنستان' : 'Legal and Translation Services in Armenia'}
+          <h2 className="text-3xl lg:text-5xl font-bold text-foreground mb-4 text-balance">
+            {getMainTitle()}
           </h2>
-          <p className="text-muted-foreground max-w-2xl mx-auto text-pretty">
+          <p className="text-muted-foreground max-w-2xl mx-auto text-pretty text-lg">
             {t.services.subtitle}
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
           {services.map((service, index) => {
-            const Icon = icons[index]
+            const Icon = service.icon
             return (
               <Card 
                 key={index} 
-                className="group hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border bg-card"
+                className="group relative overflow-hidden hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border bg-background"
               >
-                <CardHeader>
-                  <div className="w-12 h-12 rounded-lg bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary group-hover:text-primary-foreground transition-colors">
-                    <Icon className="h-6 w-6 text-primary group-hover:text-primary-foreground" />
+                <CardHeader className="relative">
+                  <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary transition-all duration-300">
+                    <Icon className="h-7 w-7 text-primary group-hover:text-primary-foreground transition-colors" />
                   </div>
-                  <CardTitle className="text-xl text-foreground">{service.title}</CardTitle>
+                  <CardTitle className="text-lg text-foreground">{service.title}</CardTitle>
                 </CardHeader>
-                <CardContent>
-                  <p className="text-muted-foreground mb-4">{service.description}</p>
+                <CardContent className="relative">
+                  <p className="text-muted-foreground mb-4 text-sm">{service.description}</p>
                   <ul className="space-y-2">
                     {service.features.map((feature, featureIndex) => (
                       <li key={featureIndex} className="flex items-center gap-2 text-sm text-muted-foreground">
@@ -113,6 +206,17 @@ export function Services() {
                       </li>
                     ))}
                   </ul>
+                  
+                  {/* Learn More Link */}
+                  <div className="mt-4 pt-4 border-t border-border">
+                    <a 
+                      href="#contact" 
+                      className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:gap-3 transition-all"
+                    >
+                      {getRequestText()}
+                      <Arrow className="h-4 w-4" />
+                    </a>
+                  </div>
                 </CardContent>
               </Card>
             )
