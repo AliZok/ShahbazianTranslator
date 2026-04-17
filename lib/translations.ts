@@ -1,8 +1,7 @@
-export type Locale = 'fa' | 'en';
+export type Locale = 'fa' | 'en' | 'hy';
 
 export const translations = {
   fa: {
-    // Header
     nav: {
       home: 'صفحه اصلی',
       services: 'خدمات',
@@ -10,52 +9,21 @@ export const translations = {
       contact: 'تماس با ما',
       callNow: 'تماس بگیرید',
     },
-    // Hero
     hero: {
       title: 'دارالترجمه رسمی شهبازیان',
       subtitle: 'مرجع حقوقی جهت ترجمه مدارک و پیگیری امور اداری در ارمنستان',
       cta: 'مشاوره رایگان',
       ctaSecondary: 'خدمات ما',
     },
-    // Services
     services: {
       title: 'خدمات ما',
       subtitle: 'ارائه خدمات حرفه‌ای ترجمه و امور حقوقی در ارمنستان',
-      items: [
-        {
-          title: 'ترجمه رسمی مدارک',
-          description: 'ترجمه رسمی کلیه مدارک (تحصیلی، شخصی، تجاری) به زبان‌های ارمنی، فارسی، آلمانی، انگلیسی، فرانسوی و ایتالیایی',
-        },
-        {
-          title: 'مهر آپوستیل',
-          description: 'انجام امور مهر آپوستیل وزارت‌های دادگستری، امور خارجه و سفارت‌ها',
-        },
-        {
-          title: 'ثبت شرکت',
-          description: 'ثبت شرکت و انجام تمام امور وابسته (سوشال کد، افتتاح حساب، تعیین حسابدار، امور کارت اقامت و ...)',
-        },
-        {
-          title: 'مشاوره مهاجرت',
-          description: 'مشاوره تخصصی مهاجرت به آلمان و ایتالیا و راهنمایی تشکیل پرونده ویزا',
-        },
-        {
-          title: 'ثبت ازدواج بین‌المللی',
-          description: 'ثبت بین‌المللی ازدواج با مدارک معتبر و قابل استناد',
-        },
-      ],
     },
-    // About
     about: {
       title: 'درباره ما',
       description: 'دارالترجمه رسمی شهبازیان با سال‌ها تجربه در ارائه خدمات ترجمه رسمی و امور حقوقی، مرجعی معتبر برای هموطنان عزیز در ارمنستان است.',
-      features: [
-        'ترجمه رسمی به ۶ زبان زنده دنیا',
-        'تیم متخصص و مجرب',
-        'پشتیبانی ۷ روز هفته',
-        'تحویل سریع و به‌موقع',
-      ],
+      goal: 'هدف ما ارائه خدمات سریع، دقیق و قابل اعتماد به هموطنان عزیز است.',
     },
-    // Contact
     contact: {
       title: 'تماس با ما',
       subtitle: 'برای مشاوره رایگان با ما در تماس باشید',
@@ -71,19 +39,33 @@ export const translations = {
         whatsapp: 'واتساپ',
         hours: 'ساعات کار',
         hoursValue: 'شنبه تا پنجشنبه، ساعت ۱۱ تا ۱۷',
+        location: 'موقعیت',
+        locationValue: 'ایروان، ارمنستان',
       },
+      contactInfo: 'اطلاعات تماس',
+      sendMessage: 'ارسال پیام',
     },
-    // Footer
     footer: {
       description: 'مرجع حقوقی جهت ترجمه مدارک و پیگیری امور اداری در ارمنستان',
-      quickLinks: 'دسترسی سریع',
       ourServices: 'خدمات ما',
+      languages: 'زبان‌های ترجمه',
       contactUs: 'تماس با ما',
+      workingHours: 'ساعات کاری:',
+      workingHoursValue: 'شنبه تا پنجشنبه، ۱۱ تا ۱۷',
       rights: 'تمامی حقوق محفوظ است',
+    },
+    stats: {
+      quality: 'خدمات معتبر',
+      qualityValue: 'تضمین کیفیت',
+      official: 'ترجمه رسمی',
+      officialValue: 'تایید شده',
+      hours: 'ساعات کاری',
+      hoursValue: '۱۱ تا ۱۷',
+      satisfaction: 'رضایت مشتری',
+      satisfactionValue: '۱۰۰٪',
     },
   },
   en: {
-    // Header
     nav: {
       home: 'Home',
       services: 'Services',
@@ -91,52 +73,21 @@ export const translations = {
       contact: 'Contact',
       callNow: 'Call Now',
     },
-    // Hero
     hero: {
       title: 'Shahbazian Official Translation',
       subtitle: 'Legal Reference for Document Translation and Administrative Affairs in Armenia',
       cta: 'Free Consultation',
       ctaSecondary: 'Our Services',
     },
-    // Services
     services: {
       title: 'Our Services',
       subtitle: 'Professional translation and legal services in Armenia',
-      items: [
-        {
-          title: 'Official Document Translation',
-          description: 'Official translation of all documents (educational, personal, commercial) in Armenian, Persian, German, English, French, and Italian',
-        },
-        {
-          title: 'Apostille Services',
-          description: 'Apostille certification from Ministry of Justice, Foreign Affairs, and Embassies',
-        },
-        {
-          title: 'Company Registration',
-          description: 'Company registration and all related services (social code, bank account, accountant, residence permit, etc.)',
-        },
-        {
-          title: 'Immigration Consultation',
-          description: 'Specialized immigration consultation to Germany and Italy with visa file guidance',
-        },
-        {
-          title: 'International Marriage Registration',
-          description: 'International marriage registration with valid and certified documents',
-        },
-      ],
     },
-    // About
     about: {
       title: 'About Us',
       description: 'Shahbazian Official Translation Office, with years of experience in providing official translation and legal services, is a trusted reference for our compatriots in Armenia.',
-      features: [
-        'Official translation in 6 languages',
-        'Expert and experienced team',
-        '7 days a week support',
-        'Fast and timely delivery',
-      ],
+      goal: 'Our goal is to provide fast, accurate and reliable services.',
     },
-    // Contact
     contact: {
       title: 'Contact Us',
       subtitle: 'Get in touch for a free consultation',
@@ -152,15 +103,94 @@ export const translations = {
         whatsapp: 'WhatsApp',
         hours: 'Working Hours',
         hoursValue: 'Saturday to Thursday, 11 AM - 5 PM',
+        location: 'Location',
+        locationValue: 'Yerevan, Armenia',
       },
+      contactInfo: 'Contact Info',
+      sendMessage: 'Send Message',
     },
-    // Footer
     footer: {
       description: 'Legal reference for document translation and administrative affairs in Armenia',
-      quickLinks: 'Quick Links',
       ourServices: 'Our Services',
+      languages: 'Translation Languages',
       contactUs: 'Contact Us',
+      workingHours: 'Working Hours:',
+      workingHoursValue: 'Saturday to Thursday, 11 to 17',
       rights: 'All rights reserved',
+    },
+    stats: {
+      quality: 'Trusted Services',
+      qualityValue: 'Quality Guaranteed',
+      official: 'Official Translation',
+      officialValue: 'Certified',
+      hours: 'Working Hours',
+      hoursValue: '11 to 17',
+      satisfaction: 'Customer Satisfaction',
+      satisfactionValue: '100%',
+    },
+  },
+  hy: {
+    nav: {
+      home: 'Glkhavor',
+      services: 'Tsarayutyunner',
+      about: 'Mer Masin',
+      contact: 'Kapvelu',
+      callNow: 'Zangaharel',
+    },
+    hero: {
+      title: 'Shahbazyan Pashtoneakan Targmanchutyun',
+      subtitle: 'Iravakan Teghekatvakan Kentron Hayastanum',
+      cta: 'Anvjar Khorhrdatvutyun',
+      ctaSecondary: 'Mer Tsarayutyunnery',
+    },
+    services: {
+      title: 'Mer Tsarayutyunnery',
+      subtitle: 'Masnagitakan targmanutyun ev iravakan tsarayutyunner Hayastanum',
+    },
+    about: {
+      title: 'Mer Masin',
+      description: 'Shahbazyan pashtoneakan targmanchakan grasenyaky, tariner phordzarutyun uneналov, vstahelի teghekatvakan kentron e hayrenaкitsneрi hamar Hayastanum.',
+      goal: 'Mer npaтакy arag, tchik ev vstaрeli tsarayutyunner maтutselн e.',
+    },
+    contact: {
+      title: 'Kapvel Mez Het',
+      subtitle: 'Kapvelu anvjar khorhrdatвuтyան hamar',
+      form: {
+        name: 'Anun Azganun',
+        phone: 'Herakhos',
+        message: 'Dzer Haghordagrutyuny',
+        submit: 'Ougharkеl',
+      },
+      info: {
+        phone: 'Herakhos',
+        telegram: 'Telegram',
+        whatsapp: 'WhatsApp',
+        hours: 'Ashkhatazhamerу',
+        hoursValue: 'Shabat - Hingshabti, 11:00 - 17:00',
+        location: 'Teghadrutyun',
+        locationValue: 'Yerevan, Hayastan',
+      },
+      contactInfo: 'Kapи Teghekutyun',
+      sendMessage: 'Ougharkеl Haghordagrutyuny',
+    },
+    footer: {
+      description: 'Iravakan teghekatvakan kentron pastatnerи targmaнuтyaн ev varchakan gortseri hamar Hayastanum',
+      ourServices: 'Mer Tsarayutyunnery',
+      languages: 'Targmanuтyaн Lezuner',
+      contactUs: 'Kapvel Mez Het',
+      workingHours: 'Ashkhatazhamerу:',
+      workingHoursValue: 'Shabat - Hingshabti, 11-17',
+      rights: 'Bolor iravunknery pashtpanvats en',
+    },
+    stats: {
+      quality: 'Vstaheli Tsarayutyunner',
+      qualityValue: 'Oraky Yerashkhiqats',
+      official: 'Pashtoneakan Targmanutyun',
+      officialValue: 'Hastatvats',
+      hours: 'Ashkhatazhamerу',
+      hoursValue: '11-17',
+      satisfaction: 'Hajakhordi Bavararvatsutyun',
+      satisfactionValue: '100%',
     },
   },
 } as const;
