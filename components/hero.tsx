@@ -47,7 +47,7 @@ export function Hero() {
   ]
 
   return (
-    <section className="relative overflow-hidden bg-background py-20 lg:py-28 min-h-[90vh] flex items-center">
+    <section className="relative overflow-hidden bg-background py-10 lg:py-12 min-h-[90vh] flex items-center">
       {/* Subtle Background Pattern */}
       <div className="absolute inset-0 overflow-hidden">
         <div className="absolute inset-0 bg-[linear-gradient(to_right,transparent_0%,transparent_49%,rgba(201,162,39,0.03)_50%,transparent_51%,transparent_100%),linear-gradient(to_bottom,transparent_0%,transparent_49%,rgba(201,162,39,0.03)_50%,transparent_51%,transparent_100%)] bg-[size:80px_80px]" />
@@ -71,7 +71,7 @@ export function Hero() {
           {/* Logo */}
           <div className="mb-8">
             <Image
-              src="/logo.jpg"
+              src="/ar-removebg-preview.png"
               alt="Shahbazian Logo"
               width={120}
               height={120}
