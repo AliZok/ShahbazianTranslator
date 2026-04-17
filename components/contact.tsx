@@ -83,112 +83,63 @@ export function Contact() {
           {/* Main Contact Card */}
           <Card className="border-border overflow-hidden bg-background">
             <CardContent className="p-0">
-              <div className="grid grid-cols-1 lg:grid-cols-2">
+              <div className="grid grid-cols-1">
                 {/* Info Side */}
-                <div className="p-8 lg:p-10 bg-primary text-primary-foreground relative overflow-hidden">
-                  <div className="relative">
-                    <h3 className="text-2xl font-bold mb-8">
+                <div className="p-8 lg:p-16 bg-white text-foreground relative overflow-hidden">
+                  <div className="relative max-w-2xl mx-auto">
+                    <h3 className="text-3xl font-bold mb-12 text-center">
                       {t.contact.contactInfo}
                     </h3>
                     
-                    <div className="space-y-6">
-                      <div className="flex items-start gap-4">
-                        <div className="p-3 rounded-xl bg-primary-foreground/10">
-                          <Clock className="h-5 w-5" />
+                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8 mb-12">
+                      <div className="text-center">
+                        <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                          <Clock className="h-6 w-6 text-primary" />
                         </div>
-                        <div>
-                          <p className="font-semibold mb-1">{t.contact.info.hours}</p>
-                          <p className="text-primary-foreground/80 text-sm">
-                            {t.contact.info.hoursValue}
-                          </p>
-                        </div>
+                        <p className="font-semibold mb-2">{t.contact.info.hours}</p>
+                        <p className="text-muted-foreground text-sm">
+                          {t.contact.info.hoursValue}
+                        </p>
                       </div>
 
-                      <div className="flex items-start gap-4">
-                        <div className="p-3 rounded-xl bg-primary-foreground/10">
-                          <MapPin className="h-5 w-5" />
+                      <div className="text-center">
+                        <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                          <MapPin className="h-6 w-6 text-primary" />
                         </div>
-                        <div>
-                          <p className="font-semibold mb-1">
-                            {t.contact.info.location}
-                          </p>
-                          <p className="text-primary-foreground/80 text-sm">
-                            {t.contact.info.locationValue}
-                          </p>
-                        </div>
+                        <p className="font-semibold mb-2">
+                          {t.contact.info.location}
+                        </p>
+                        <p className="text-muted-foreground text-sm">
+                          {t.contact.info.locationValue}
+                        </p>
                       </div>
 
-                      <div className="flex items-start gap-4">
-                        <div className="p-3 rounded-xl bg-primary-foreground/10">
-                          <Phone className="h-5 w-5" />
+                      <div className="text-center">
+                        <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mx-auto mb-4">
+                          <Phone className="h-6 w-6 text-primary" />
                         </div>
-                        <div>
-                          <p className="font-semibold mb-1">{t.contact.info.phone}</p>
-                          <p className="text-primary-foreground/80 text-sm" dir="ltr">
-                            +374 96 680 280
-                          </p>
-                        </div>
+                        <p className="font-semibold mb-2">{t.contact.info.phone}</p>
+                        <p className="text-muted-foreground text-sm" dir="ltr">
+                          +374 96 680 280
+                        </p>
                       </div>
                     </div>
 
                     {/* Social Links */}
-                    <div className="mt-10 pt-8 border-t border-primary-foreground/20">
-                      <p className="text-sm font-medium mb-4">
+                    <div className="text-center">
+                      <p className="text-sm font-medium mb-6">
                         {getSocialText()}
                       </p>
-                      <div className="flex gap-3">
-                        <a href="https://wa.me/37496680280" target="_blank" rel="noopener noreferrer" className="p-3 rounded-xl bg-primary-foreground/10 hover:bg-primary-foreground/20 transition-colors">
-                          <MessageCircle className="h-5 w-5" />
+                      <div className="flex justify-center gap-4">
+                        <a href="https://wa.me/37496680280" target="_blank" rel="noopener noreferrer" className="p-4 rounded-2xl bg-primary/10 hover:bg-primary/20 transition-all hover:scale-105">
+                          <MessageCircle className="h-6 w-6 text-primary" />
                         </a>
-                        <a href="https://t.me/+37496680280" target="_blank" rel="noopener noreferrer" className="p-3 rounded-xl bg-primary-foreground/10 hover:bg-primary-foreground/20 transition-colors">
-                          <Send className="h-5 w-5" />
+                        <a href="https://t.me/+37496680280" target="_blank" rel="noopener noreferrer" className="p-4 rounded-2xl bg-primary/10 hover:bg-primary/20 transition-all hover:scale-105">
+                          <Send className="h-6 w-6 text-primary" />
                         </a>
                       </div>
                     </div>
                   </div>
-                </div>
-
-                {/* Form Side */}
-                <div className="p-8 lg:p-10 bg-background">
-                  <h3 className="text-2xl font-bold text-foreground mb-8">
-                    {t.contact.sendMessage}
-                  </h3>
-                  <form className="space-y-5">
-                    <div>
-                      <label className="block text-sm font-medium text-foreground mb-2">
-                        {t.contact.form.name}
-                      </label>
-                      <input
-                        type="text"
-                        className="w-full px-4 py-3.5 rounded-xl border border-border bg-muted text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
-                        placeholder={t.contact.form.name}
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium text-foreground mb-2">
-                        {t.contact.form.phone}
-                      </label>
-                      <input
-                        type="tel"
-                        dir="ltr"
-                        className="w-full px-4 py-3.5 rounded-xl border border-border bg-muted text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
-                        placeholder="+374 ..."
-                      />
-                    </div>
-                    <div>
-                      <label className="block text-sm font-medium text-foreground mb-2">
-                        {t.contact.form.message}
-                      </label>
-                      <textarea
-                        rows={4}
-                        className="w-full px-4 py-3.5 rounded-xl border border-border bg-muted text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none transition-all"
-                        placeholder={t.contact.form.message}
-                      />
-                    </div>
-                    <Button type="submit" size="lg" className="w-full py-6 text-base font-semibold">
-                      {t.contact.form.submit}
-                    </Button>
-                  </form>
                 </div>
               </div>
             </CardContent>
