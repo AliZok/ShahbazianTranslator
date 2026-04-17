@@ -34,21 +34,17 @@ export function Footer() {
   }
 
   return (
-    <footer className="bg-gradient-to-br from-primary via-primary to-accent text-primary-foreground relative overflow-hidden">
-      {/* Decorative Elements */}
-      <div className="absolute top-0 right-0 w-96 h-96 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2" />
-      <div className="absolute bottom-0 left-0 w-80 h-80 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2" />
-      
-      <div className="container mx-auto px-4 lg:px-8 py-16 relative">
+    <footer className="bg-primary text-primary-foreground">
+      <div className="container mx-auto px-4 lg:px-8 py-16">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-12">
           {/* Logo & Description */}
           <div className="lg:col-span-1">
             <Image
-              src="https://hebbkx1anhila5yf.public.blob.vercel-storage.com/shahbazian-translate.PNG-FOwxq4DtDNkbeDbUIua99v3xwEafKb.png"
+              src="/logo.jpg"
               alt={getCompanyName()}
-              width={160}
-              height={50}
-              className="h-12 w-auto mb-5 brightness-0 invert"
+              width={80}
+              height={80}
+              className="h-16 w-16 mb-5 rounded-lg"
             />
             <p className="text-primary-foreground/80 text-sm leading-relaxed mb-6">
               {t.footer.description}
@@ -165,11 +161,11 @@ export function Footer() {
       <div className="border-t border-primary-foreground/10">
         <div className="container mx-auto px-4 lg:px-8 py-6">
           <p className="text-center text-primary-foreground/60 text-sm flex items-center justify-center gap-1 flex-wrap">
-            <span>© {new Date().getFullYear()} {getCompanyName()}.</span>
+            <span>{new Date().getFullYear()} {getCompanyName()}.</span>
             <span>{t.footer.rights}.</span>
             <span className="flex items-center gap-1">
               {getMadeWithText().before}
-              <Heart className="h-3.5 w-3.5 text-rose-400 fill-rose-400" />
+              <Heart className="h-3.5 w-3.5 text-primary-foreground fill-primary-foreground" />
               {getMadeWithText().after}
             </span>
           </p>

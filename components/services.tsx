@@ -22,49 +22,42 @@ const servicesData = {
       description: "تایید مدارک با مهر نوتار رسمی",
       features: ["تایید رسمی مدارک", "مهر نوتار معتبر", "پذیرش در تمام ادارات"],
       icon: Stamp,
-      gradient: "from-blue-500/20 to-cyan-500/20",
     },
     {
       title: "مهر اپوستیل",
       description: "مهر اپوستیل وزارت خارجه و وزارت دادگستری",
       features: ["وزارت خارجه", "وزارت دادگستری", "سفارت‌ها"],
       icon: FileCheck,
-      gradient: "from-emerald-500/20 to-teal-500/20",
     },
     {
       title: "خدمات ورک پرمیت",
       description: "انجام امور اجازه کار در ارمنستان",
       features: ["مجوز کار رسمی", "پیگیری پرونده", "مشاوره تخصصی"],
       icon: Briefcase,
-      gradient: "from-amber-500/20 to-orange-500/20",
     },
     {
       title: "خدمات کارت اقامت",
       description: "دریافت و تمدید کارت اقامت",
       features: ["دریافت اقامت", "تمدید کارت", "تغییر وضعیت"],
       icon: CreditCard,
-      gradient: "from-rose-500/20 to-pink-500/20",
     },
     {
       title: "مشاوره حقوقی و قانونی",
       description: "مشاوره تخصصی در امور حقوقی",
       features: ["مشاوره رایگان اولیه", "راهنمایی قانونی", "پیگیری پرونده‌ها"],
       icon: Scale,
-      gradient: "from-violet-500/20 to-purple-500/20",
     },
     {
       title: "افتتاح حساب فینتیبا",
       description: "کمک در افتتاح حساب Fintiba برای ویزای آلمان",
       features: ["راهنمایی کامل", "پشتیبانی فارسی", "تایید سریع"],
       icon: Landmark,
-      gradient: "from-sky-500/20 to-indigo-500/20",
     },
     {
       title: "ترجمه مدارک آلمانی",
       description: "ترجمه رسمی + لگال مدارک + مهر اپوستیل",
       features: ["ترجمه رسمی", "لگال‌سازی", "مهر اپوستیل"],
       icon: Languages,
-      gradient: "from-fuchsia-500/20 to-rose-500/20",
     },
   ],
   en: [
@@ -73,100 +66,86 @@ const servicesData = {
       description: "Document certification with official notary stamp",
       features: ["Official certification", "Valid notary stamp", "Accepted everywhere"],
       icon: Stamp,
-      gradient: "from-blue-500/20 to-cyan-500/20",
     },
     {
       title: "Apostille Stamp",
       description: "Ministry of Foreign Affairs & Justice apostille",
       features: ["Foreign Ministry", "Ministry of Justice", "Embassies"],
       icon: FileCheck,
-      gradient: "from-emerald-500/20 to-teal-500/20",
     },
     {
       title: "Work Permit Services",
       description: "Work permit processing in Armenia",
       features: ["Official work permit", "Case follow-up", "Expert consultation"],
       icon: Briefcase,
-      gradient: "from-amber-500/20 to-orange-500/20",
     },
     {
       title: "Residence Card Services",
       description: "Residence card acquisition and renewal",
       features: ["Card acquisition", "Card renewal", "Status change"],
       icon: CreditCard,
-      gradient: "from-rose-500/20 to-pink-500/20",
     },
     {
       title: "Legal Consultation",
       description: "Expert legal and juridical consulting",
       features: ["Free initial consultation", "Legal guidance", "Case follow-up"],
       icon: Scale,
-      gradient: "from-violet-500/20 to-purple-500/20",
     },
     {
       title: "Fintiba Account Opening",
       description: "Assistance with Fintiba account for German visa",
       features: ["Complete guidance", "Persian support", "Fast approval"],
       icon: Landmark,
-      gradient: "from-sky-500/20 to-indigo-500/20",
     },
     {
       title: "German Document Translation",
       description: "Official translation + Legalization + Apostille stamp",
       features: ["Official translation", "Legalization", "Apostille stamp"],
       icon: Languages,
-      gradient: "from-fuchsia-500/20 to-rose-500/20",
     },
   ],
   hy: [
     {
       title: "Notar Knik",
-      description: "Pastatneрi hastaтuм pashtoneakan notarov",
-      features: ["Pashtoneakan hastatum", "Vaveр notar knik", "Yndunvuм amenur"],
+      description: "Pastatghteri hastatum pashtoneakan notarov",
+      features: ["Pashtoneakan hastatum", "Vaver notar knik", "Yndunvum amenur"],
       icon: Stamp,
-      gradient: "from-blue-500/20 to-cyan-500/20",
     },
     {
       title: "Apostil Knik",
-      description: "Artakin gortseri ev artadaтuтyan nakhararuтyunneri apostil",
-      features: ["Artakin gortseri nakh.", "Artadaтuтyan nakh.", "Despanaтner"],
+      description: "Artakin gortseri ev artadatutyan nakhararutyunneri apostil",
+      features: ["Artakin gortseri nakh.", "Artadatutyan nakh.", "Despanatner"],
       icon: FileCheck,
-      gradient: "from-emerald-500/20 to-teal-500/20",
     },
     {
-      title: "Ashkhatanki Тuyltвuтyun",
-      description: "Ashkhatanki тuyltвuтyan dzevakerpuм Hayastanuм",
-      features: ["Pashtoneakan тuyltвuтyun", "Gortsi hetkntum", "Masnagitakan khorhrдatвuтyun"],
+      title: "Ashkhatanki Tuyltvutyun",
+      description: "Ashkhatanki tuyltvutyan dzevakerpum Hayastanum",
+      features: ["Pashtoneakan tuyltvutyun", "Gortsi hetkntum", "Masnagitakan khorhrdatvutyun"],
       icon: Briefcase,
-      gradient: "from-amber-500/20 to-orange-500/20",
     },
     {
-      title: "Katsuтyan Qarti Tsarayuтyunner",
-      description: "Katsuтyan qarti dzerqberum ev еrkararayuм",
-      features: ["Qarti dzerqberum", "Qarti erkararayuм", "Kargavijaкi pokhutyan"],
+      title: "Katsutyаn Qarti Tsarayutyunner",
+      description: "Katsutyаn qarti dzerqberum ev erkararayum",
+      features: ["Qarti dzerqberum", "Qarti erkararayum", "Kargavijakі pokhutyan"],
       icon: CreditCard,
-      gradient: "from-rose-500/20 to-pink-500/20",
     },
     {
-      title: "Iravakan Khorhrдatвuтyun",
-      description: "Masnagitakan iravakan khorhrдatвuтyun",
-      features: ["Anvjar skzbnaкan khorhrдatвuтyun", "Iravakan ughghekuтyun", "Gortseri hetkntum"],
+      title: "Iravakan Khorhrdatvutyun",
+      description: "Masnagitakan iravakan khorhrdatvutyun",
+      features: ["Anvjar skzbnakan khorhrdatvutyun", "Iravakan ughghekutyun", "Gortseri hetkntum"],
       icon: Scale,
-      gradient: "from-violet-500/20 to-purple-500/20",
     },
     {
       title: "Fintiba Hashvi Batsun",
-      description: "Fintiba hashvi batsмan оzhandakuтyun germanakan vizayi hamar",
-      features: ["Amboghjakan ughghekuтyun", "Parseren ajaktsutyan", "Arag hastatum"],
+      description: "Fintiba hashvi batsman ozhаndakutyun germanakan vizayi hamar",
+      features: ["Amboghjakan ughghekutyun", "Parseren ajaktsutyan", "Arag hastatum"],
       icon: Landmark,
-      gradient: "from-sky-500/20 to-indigo-500/20",
     },
     {
-      title: "Germaneren Pastatneрi Targmanuтyun",
-      description: "Pashtoneakan targmanuтyun + Legalizatsia + Apostil knik",
-      features: ["Pashtoneakan targmanuтyun", "Legalizatsia", "Apostil knik"],
+      title: "Germaneren Pastatghteri Targmanutyun",
+      description: "Pashtoneakan targmanutyun + Legalizatsia + Apostil knik",
+      features: ["Pashtoneakan targmanutyun", "Legalizatsia", "Apostil knik"],
       icon: Languages,
-      gradient: "from-fuchsia-500/20 to-rose-500/20",
     },
   ],
 }
@@ -178,18 +157,18 @@ export function Services() {
 
   const getMainTitle = () => {
     if (locale === 'fa') return 'خدمات حقوقی و ترجمه در ارمنستان'
-    if (locale === 'hy') return 'Iravakan ev Targmanchakan Tsarayuтyunner Hayastanuм'
+    if (locale === 'hy') return 'Iravakan ev Targmanchakan Tsarayutyunner Hayastanum'
     return 'Legal and Translation Services in Armenia'
   }
 
   const getRequestText = () => {
     if (locale === 'fa') return 'درخواست خدمات'
-    if (locale === 'hy') return 'Patvirel Tsarayuтyunny'
+    if (locale === 'hy') return 'Patvirel Tsarayutyunny'
     return 'Request Service'
   }
 
   return (
-    <section id="services" className="py-20 lg:py-28 bg-gradient-to-b from-secondary/30 via-secondary/50 to-secondary/30">
+    <section id="services" className="py-20 lg:py-28 bg-muted">
       <div className="container mx-auto px-4 lg:px-8">
         <div className="text-center mb-16">
           <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4 border border-primary/20">
@@ -209,16 +188,13 @@ export function Services() {
             return (
               <Card 
                 key={index} 
-                className="group relative overflow-hidden hover:shadow-xl transition-all duration-500 hover:-translate-y-2 border-border bg-card"
+                className="group relative overflow-hidden hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border bg-background"
               >
-                {/* Gradient Background on Hover */}
-                <div className={`absolute inset-0 bg-gradient-to-br ${service.gradient} opacity-0 group-hover:opacity-100 transition-opacity duration-500`} />
-                
                 <CardHeader className="relative">
-                  <div className="w-14 h-14 rounded-xl bg-gradient-to-br from-primary/20 to-primary/5 flex items-center justify-center mb-4 group-hover:scale-110 group-hover:from-primary group-hover:to-primary/80 transition-all duration-300">
+                  <div className="w-14 h-14 rounded-xl bg-primary/10 flex items-center justify-center mb-4 group-hover:bg-primary transition-all duration-300">
                     <Icon className="h-7 w-7 text-primary group-hover:text-primary-foreground transition-colors" />
                   </div>
-                  <CardTitle className="text-lg text-foreground group-hover:text-primary transition-colors">{service.title}</CardTitle>
+                  <CardTitle className="text-lg text-foreground">{service.title}</CardTitle>
                 </CardHeader>
                 <CardContent className="relative">
                   <p className="text-muted-foreground mb-4 text-sm">{service.description}</p>
@@ -232,7 +208,7 @@ export function Services() {
                   </ul>
                   
                   {/* Learn More Link */}
-                  <div className="mt-4 pt-4 border-t border-border/50">
+                  <div className="mt-4 pt-4 border-t border-border">
                     <a 
                       href="#contact" 
                       className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:gap-3 transition-all"

@@ -14,21 +14,18 @@ export function Contact() {
       title: t.contact.info.phone,
       value: "+374 96 680 280",
       href: "tel:+37496680280",
-      color: "from-blue-500 to-cyan-500",
     },
     {
       icon: MessageCircle,
       title: t.contact.info.whatsapp,
       value: "+374 96 680 280",
       href: "https://wa.me/37496680280",
-      color: "from-emerald-500 to-teal-500",
     },
     {
       icon: Send,
       title: t.contact.info.telegram,
       value: "+374 96 680 280",
       href: "https://t.me/+37496680280",
-      color: "from-sky-500 to-indigo-500",
     },
   ]
 
@@ -45,11 +42,7 @@ export function Contact() {
   }
 
   return (
-    <section id="contact" className="py-20 lg:py-28 bg-gradient-to-b from-secondary/30 via-secondary/50 to-secondary/30 relative overflow-hidden">
-      {/* Background Decorations */}
-      <div className="absolute top-20 left-20 w-72 h-72 bg-primary/5 rounded-full blur-3xl" />
-      <div className="absolute bottom-20 right-20 w-80 h-80 bg-accent/5 rounded-full blur-3xl" />
-      
+    <section id="contact" className="py-20 lg:py-28 bg-muted relative overflow-hidden">
       <div className="container mx-auto px-4 lg:px-8 relative">
         <div className="text-center mb-16">
           <span className="inline-block px-4 py-2 rounded-full bg-primary/10 text-primary text-sm font-medium mb-4 border border-primary/20">
@@ -74,13 +67,10 @@ export function Contact() {
                 rel="noopener noreferrer"
                 className="block group"
               >
-                <Card className="h-full hover:shadow-xl transition-all duration-300 hover:-translate-y-2 border-border cursor-pointer bg-card overflow-hidden relative">
-                  {/* Gradient Background on Hover */}
-                  <div className={`absolute inset-0 bg-gradient-to-br ${method.color} opacity-0 group-hover:opacity-10 transition-opacity duration-300`} />
-                  
-                  <CardContent className="p-8 text-center relative">
-                    <div className={`w-16 h-16 rounded-2xl bg-gradient-to-br ${method.color} flex items-center justify-center mx-auto mb-5 group-hover:scale-110 transition-transform duration-300`}>
-                      <method.icon className="h-7 w-7 text-white" />
+                <Card className="h-full hover:shadow-lg transition-all duration-300 hover:-translate-y-1 border-border cursor-pointer bg-background overflow-hidden">
+                  <CardContent className="p-8 text-center">
+                    <div className="w-16 h-16 rounded-2xl bg-primary/10 flex items-center justify-center mx-auto mb-5 group-hover:bg-primary transition-all duration-300">
+                      <method.icon className="h-7 w-7 text-primary group-hover:text-primary-foreground transition-colors" />
                     </div>
                     <h3 className="font-semibold text-foreground mb-2 text-lg">{method.title}</h3>
                     <p className="text-muted-foreground font-medium" dir="ltr">{method.value}</p>
@@ -91,15 +81,11 @@ export function Contact() {
           </div>
 
           {/* Main Contact Card */}
-          <Card className="border-border overflow-hidden bg-card shadow-xl">
+          <Card className="border-border overflow-hidden bg-background">
             <CardContent className="p-0">
               <div className="grid grid-cols-1 lg:grid-cols-2">
                 {/* Info Side */}
-                <div className="p-8 lg:p-10 bg-gradient-to-br from-primary via-primary to-accent text-primary-foreground relative overflow-hidden">
-                  {/* Decorative Circles */}
-                  <div className="absolute top-0 right-0 w-40 h-40 bg-white/5 rounded-full -translate-y-1/2 translate-x-1/2" />
-                  <div className="absolute bottom-0 left-0 w-32 h-32 bg-white/5 rounded-full translate-y-1/2 -translate-x-1/2" />
-                  
+                <div className="p-8 lg:p-10 bg-primary text-primary-foreground relative overflow-hidden">
                   <div className="relative">
                     <h3 className="text-2xl font-bold mb-8">
                       {t.contact.contactInfo}
@@ -107,7 +93,7 @@ export function Contact() {
                     
                     <div className="space-y-6">
                       <div className="flex items-start gap-4">
-                        <div className="p-3 rounded-xl bg-primary-foreground/10 backdrop-blur-sm">
+                        <div className="p-3 rounded-xl bg-primary-foreground/10">
                           <Clock className="h-5 w-5" />
                         </div>
                         <div>
@@ -119,7 +105,7 @@ export function Contact() {
                       </div>
 
                       <div className="flex items-start gap-4">
-                        <div className="p-3 rounded-xl bg-primary-foreground/10 backdrop-blur-sm">
+                        <div className="p-3 rounded-xl bg-primary-foreground/10">
                           <MapPin className="h-5 w-5" />
                         </div>
                         <div>
@@ -133,7 +119,7 @@ export function Contact() {
                       </div>
 
                       <div className="flex items-start gap-4">
-                        <div className="p-3 rounded-xl bg-primary-foreground/10 backdrop-blur-sm">
+                        <div className="p-3 rounded-xl bg-primary-foreground/10">
                           <Phone className="h-5 w-5" />
                         </div>
                         <div>
@@ -163,7 +149,7 @@ export function Contact() {
                 </div>
 
                 {/* Form Side */}
-                <div className="p-8 lg:p-10 bg-card">
+                <div className="p-8 lg:p-10 bg-background">
                   <h3 className="text-2xl font-bold text-foreground mb-8">
                     {t.contact.sendMessage}
                   </h3>
@@ -174,7 +160,7 @@ export function Contact() {
                       </label>
                       <input
                         type="text"
-                        className="w-full px-4 py-3.5 rounded-xl border border-border bg-secondary/50 text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+                        className="w-full px-4 py-3.5 rounded-xl border border-border bg-muted text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
                         placeholder={t.contact.form.name}
                       />
                     </div>
@@ -185,7 +171,7 @@ export function Contact() {
                       <input
                         type="tel"
                         dir="ltr"
-                        className="w-full px-4 py-3.5 rounded-xl border border-border bg-secondary/50 text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
+                        className="w-full px-4 py-3.5 rounded-xl border border-border bg-muted text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent transition-all"
                         placeholder="+374 ..."
                       />
                     </div>
@@ -195,11 +181,11 @@ export function Contact() {
                       </label>
                       <textarea
                         rows={4}
-                        className="w-full px-4 py-3.5 rounded-xl border border-border bg-secondary/50 text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none transition-all"
+                        className="w-full px-4 py-3.5 rounded-xl border border-border bg-muted text-foreground placeholder:text-muted-foreground focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent resize-none transition-all"
                         placeholder={t.contact.form.message}
                       />
                     </div>
-                    <Button type="submit" size="lg" className="w-full py-6 text-base font-semibold shadow-lg shadow-primary/20 hover:shadow-xl hover:shadow-primary/30 transition-all">
+                    <Button type="submit" size="lg" className="w-full py-6 text-base font-semibold">
                       {t.contact.form.submit}
                     </Button>
                   </form>
